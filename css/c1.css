@@ -1,0 +1,223 @@
+*{
+	padding: 0px;
+	margin: 0px;
+	box-shadow: border-box;
+	
+}
+lin{
+	background-color: aliceblue;
+}
+.bin{
+	width: 100%;
+	height: 60px; 
+	background-color: #000000;
+	display: flex;
+	justify-content: space-between;
+	padding: 0px 5%;
+	line-height: 60px;
+	left: 0;
+	 box-shadow: -2px 3px 2px dimgray;
+}
+.dou{
+	width: 1530px;
+}
+.bin_logo{
+	color: aliceblue;
+	font-size: 28px;
+	text-align: left;
+	font-weight: bold;
+}
+.bin_meus{
+	 width: 50%;
+	 display: flex;
+	 justify-content: space-between;
+ }
+ a{
+	 text-decoration: none;
+	 text-align: center;
+	width: calc(100%/5);
+	 color: #ff0000;
+ }
+.zhe{
+	 background-color: #00e390;
+	 font-size: 26px;
+	 font-weight: bold;
+	 color: #181818;
+	 font-family: 宋体;
+	 display: inline-block;
+ }
+ .zhe:hover{
+	 background-color: black;
+	 color: #00ed00;
+ }
+.bin_search{
+	width: 25%;
+	height: 40px;
+	position: relative;
+}
+.bin_search input{
+	width: 92%;
+	height: 100%;
+	outline: none;
+	text-align: .5em;
+	border-radius: 5px;
+	border: transparent;
+}
+.jie{
+	width: 110%;
+	height: 93vh;
+	margin-top: 0px;
+	 box-shadow: 2px 3px 2px dimgray;
+}
+.bin_title{
+	width: 230px;
+	height: 40px;
+	text-align: center;
+	 text-shadow: 1px 1px 2px #00e390;
+	line-height: 4px;
+	font-size: 23px;
+	border: 3px solid #00e390;
+	margin: 30px auto;
+	color: #00e390;
+	font-weight: bold;
+	border-radius: 20px; 
+	 box-shadow: -2px 3px 2px dimgray;
+}
+.bin_box{
+	width: 108%;
+	height: auto;
+	border: 1px solid lightgray;
+	margin: 20px auto;
+	border-radius: 12px;
+	padding: 20px;
+	 box-shadow: -2px -3px 2px dimgray;
+}
+ .msgs{
+	 display: flex;
+	 justify-content: space-between;
+ }
+ .left_texts{
+	 width: 100%;
+	  text-shadow: 3px 3px 5px #00e390;
+	  font-family:宋体;
+		line-height: 1.8;
+ }
+ .right_pic{
+	 width: 20%;
+ }
+ .right_pic img{
+	 width: 100%;
+	 height: 49%;
+	 border-radius: 12px;
+	 border: 1px solid lightgray;
+	 box-shadow: 2px 3px 2px dimgray;
+	 cursor: pointer;
+ }
+ .right_pic img:nth-child(1):hover{
+	 transition: all .3;
+	 transform: translateY(-10px);
+ }
+ .right_pic img:nth-child(2):hover{
+ 	 transition: all .3;
+ 	 transform: translateY(10px);
+ }
+ .beijing{
+	 display: flex;
+	 justify-content: space-between;
+ }
+ .right_pic{
+ 	 width: 20%;
+ }
+ .beijing .left_pic img{
+ 	 width: 110%;
+ 	 height: 49%;
+ 	 border-radius: 12px;
+ 	 border: 1px solid lightgray;
+ 	 box-shadow: 2px 3px 2px dimgray;
+ 	 cursor: pointer;
+ }
+.left_pic img:nth-child(1):hover{
+ 	 transition: all .3;
+ 	 transform: translateY(-10px);
+ }
+.left_pic img:nth-child(2):hover{
+ 	 transition: all .3;
+ 	 transform: translateY(10px);
+	 
+ }
+ .beijing .right_texts{
+width: 1000%;
+height: 30px;
+	text-shadow: 1px 1px 10px #ffff00;
+	font-family:宋体;
+	line-height: 2.6;
+
+ }
+ .right_texts p{
+ 	text-indent: 3em;
+ 	margin-bottom: 10px;
+
+ }
+ .chuhuo{
+	display: flex;
+	justify-content: space-between; 
+ }
+ .chuhuo img{
+	 width: calc(99%/6);
+	 height: 250px;
+	 transition: all;0.3s ease;
+ }
+.bin_box img:nth-child(1):hover{
+ 	 transition: all .3;
+ 	 transform: translateY(-10px);
+ }
+.bin_box img:nth-child(2):hover{
+ 	 transition: all .3;
+ 	 transform: translateY(-10px);
+ }
+ .bin_box img:nth-child(3):hover{
+  	 transition: all .3;
+  	 transform: translateY(-10px);
+  }
+ .bin_box img:nth-child(4):hover{
+  	 transition: all .3;
+  	 transform: translateY(-10px);
+  }
+  .bin_box img:nth-child(5):hover{
+   	 transition: all .3;
+   	 transform: translateY(-10px);
+   }
+  .bin_box img:nth-child(6):hover{
+   	 transition: all .3;
+   	 transform: translateY(-10px);
+   }
+ taiji_bagua{
+ 	width: 110%;
+ 	height: auto;
+ 	margin: 20px auto;
+ 	border: 2px solid black;
+ 	border-bottom: none; 
+ 	border-radius: none;
+ 	border-left: none;
+ 	padding: 10px; 
+	text-align: center;
+ }
+ .taiji_bagua h3{
+ 	font-family: "SimSun", serif; 
+ 	font-size: 14px;
+ 	color: #000000;
+ 	font-weight: bold; 
+ 	margin: 0 0 10px 0;
+	text-align: center;
+ }
+ 
+ .taiji_bagua p{
+ 	font-family: "SimSun", serif; 
+ 	font-size: 12px; 
+ 	color: #333; 
+ 	line-height: 1.4; 
+ 	text-align: left;
+ 	margin: 5px 0; /
+ 	text-indent: 0; 
+	text-align: center;
+ }

@@ -1,0 +1,6 @@
+ .juese{
+	 list-style: none;
+ }
+ .juese li{
+	 width: calc(100%/4-20px);
+ }
